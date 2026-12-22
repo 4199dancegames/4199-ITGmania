@@ -299,7 +299,7 @@ void GameLoop::RunGameLoop() {
 
     UpdateAllButDraw();
 
-    CallEveryNFrames(500, CheckInputDevices);
+    // CallEveryNFrames(500, CheckInputDevices);
 
     SCREENMAN->Draw();
   }
